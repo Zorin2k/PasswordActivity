@@ -1,5 +1,5 @@
 [
-  {"username": "user01", "password": "SET_IN_FIREBASE_AUTH", "deviceId": "PASTE-FINGERPRINT-01", "enabled": true},
+  {"username": "roy", "password": "test", "deviceId": "PZ-A1E27690-0FB4C1C6-252ED43E-25621B8D", "enabled": true},
   {"username": "user02", "password": "SET_IN_FIREBASE_AUTH", "deviceId": "PASTE-FINGERPRINT-02", "enabled": true},
   {"username": "user03", "password": "SET_IN_FIREBASE_AUTH", "deviceId": "PASTE-FINGERPRINT-03", "enabled": true},
   {"username": "user04", "password": "SET_IN_FIREBASE_AUTH", "deviceId": "PASTE-FINGERPRINT-04", "enabled": true},
